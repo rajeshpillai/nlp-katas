@@ -1,3 +1,5 @@
+> **This repository has moved to [algorisys-oss/nlp-katas](https://github.com/algorisys-oss/nlp-katas).** This copy is archived and no longer updated.
+
 # NLP Katas
 
 Learn NLP as a representation and modeling discipline — from raw text to transformers.
